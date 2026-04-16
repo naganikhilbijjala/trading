@@ -39,6 +39,8 @@ The user is currently invested in index funds and believes algorithmic strategie
 
 Quantitative strategy approach: combine multiple signal types (moving averages, breakouts, P/E ratios, earnings data, market sentiment) and use ML/statistical methods to weight them. The system decides when and how frequently to trade rather than following a fixed schedule.
 
+**Critical emphasis from user:** Stock markets are mostly driven by news sentiments, quarterly earnings, and new deals between companies. News analysis is a first-class signal — not an afterthought. The system must actively analyze news when picking stocks, tracking earnings events, M&A activity, and sentiment shifts as primary drivers alongside technical and fundamental signals.
+
 ## Constraints
 
 - **Broker**: Alpaca API — paper trading environment first, live trading later
